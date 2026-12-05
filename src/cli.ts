@@ -50,7 +50,11 @@ console.log(`"${commandToUse} ${commandArgs?.join(' ') || ''}"`);
 // LDENV_BASE_FOLDER, `.env.local`, `.env.<mode>`, `.env.<mode>.local`); a value
 // the environment already has is kept.
 const mode = options['mode']?.[0] ?? options['m']?.[0];
-loadEnv(mode ? {mode} : undefined);
+try {
+	loadEnv(mode ? {mode} : undefined);
+} catch (err) {
+	error(`as-soon: ${(err as Error).message}`);
+}
 
 
 function _execute() {

@@ -30,6 +30,9 @@
 	"bin": {
 		"as-soon": "dist/cli.js"
 	},
+	"engines": {
+		"node": ">=18"
+	},
 	"dependencies": {
 		"@parcel/watcher": "^2.5.4",
 		"ldenv": "^0.10.1",

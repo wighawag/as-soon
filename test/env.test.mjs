@@ -35,7 +35,7 @@ function seen(cwd, args, env = {}) {
 		}, 15000);
 		child.stdout.on('data', (data) => {
 			out += data;
-			const match = /^SEEN=(.*)$/m.exec(out);
+			const match = /^SEEN=(.*)\r?\n/m.exec(out);
 			if (match) {
 				clearTimeout(timer);
 				child.kill();

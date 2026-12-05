@@ -1,9 +1,6 @@
 allowBuilds:
   "@parcel/watcher": false
+# the author's own packages, taken the day they are published
 minimumReleaseAgeExclude:
-  - '@ldenv/darwin-arm64@0.10.1'
-  - '@ldenv/darwin-x64@0.10.1'
-  - '@ldenv/linux-arm64@0.10.1'
-  - '@ldenv/linux-x64@0.10.1'
-  - '@ldenv/windows-x64@0.10.1'
-  - ldenv@0.10.1
+  - ldenv
+  - "@ldenv/*"
