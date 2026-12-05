@@ -1,0 +1,9 @@
+allowBuilds:
+  "@parcel/watcher": false
+minimumReleaseAgeExclude:
+  - '@ldenv/darwin-arm64@0.10.1'
+  - '@ldenv/darwin-x64@0.10.1'
+  - '@ldenv/linux-arm64@0.10.1'
+  - '@ldenv/linux-x64@0.10.1'
+  - '@ldenv/windows-x64@0.10.1'
+  - ldenv@0.10.1
