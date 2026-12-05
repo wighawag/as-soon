@@ -128,11 +128,14 @@ This is useful for configuration files that might be created later.
 ## Command-Line Options
 
 - `-w <path>` - Specify a directory or file to watch (can be used multiple times)
+- `-m <mode>` or `--mode <mode>` - The mode whose env files are loaded (`.env.<mode>`, `.env.<mode>.local`)
 - All other arguments are treated as the command to execute
 
 ## Environment Variables
 
-as-soon automatically loads environment variables from `.env` files using `ldenv`.
+as-soon automatically loads environment variables from `.env` files using `ldenv` (0.10), before it runs the command: `.env`, the files its `LDENV_EXTRA_FILES` names, `.env.local`, then `.env.<mode>` and `.env.<mode>.local` with a mode, and the folder `LDENV_BASE_FOLDER` names. A variable the environment already has keeps its value, and a reference such as `${PORT}` resolves against every file loaded, so `URL="http://127.0.0.1:${PORT}"` in `.env` takes `PORT` from an extra file. See [ldenv](https://github.com/wighawag/ldenv).
+
+Since 0.2.0. as-soon 0.1 used ldenv 0.3, which ignores `LDENV_EXTRA_FILES`: such a reference expanded empty, and the command inherited the broken value as its environment, where it outranks the files its own ldenv reads.
 
 ## License
 

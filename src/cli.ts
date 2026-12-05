@@ -46,11 +46,11 @@ const commandToUse = command!;
 
 console.log(`"${commandToUse} ${commandArgs?.join(' ') || ''}"`);
 
-if (options['mode'] || options['m']) {
-	loadEnv({mode: options['mode'][0] || options['m'][0]});
-} else {
-	loadEnv();
-}
+// The folder's env files, through ldenv (`.env`, its LDENV_EXTRA_FILES and
+// LDENV_BASE_FOLDER, `.env.local`, `.env.<mode>`, `.env.<mode>.local`); a value
+// the environment already has is kept.
+const mode = options['mode']?.[0] ?? options['m']?.[0];
+loadEnv(mode ? {mode} : undefined);
 
 
 function _execute() {
