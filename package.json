@@ -23,6 +23,7 @@
 		"access": "public"
 	},
 	"type": "module",
+	"packageManager": "pnpm@11.25.0",
 	"files": [
 		"src",
 		"dist"
@@ -39,6 +40,7 @@
 		"lodash-es": "^4.17.23"
 	},
 	"devDependencies": {
+		"@changesets/cli": "^2.31.1",
 		"@types/lodash-es": "^4.17.12",
 		"@types/node": "^25.0.10",
 		"as-soon": "^0.0.11",
@@ -47,6 +49,7 @@
 	"scripts": {
 		"build": "tsc --project tsconfig.json",
 		"dev": "as-soon -w src pnpm build",
-		"test": "pnpm build && node --test test/*.test.mjs"
+		"test": "pnpm build && node --test test/*.test.mjs",
+		"release:ci": "pnpm test && pnpm changeset publish"
 	}
 }

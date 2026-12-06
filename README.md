@@ -137,6 +137,10 @@ as-soon automatically loads environment variables from `.env` files using `ldenv
 
 Since 0.2.0. as-soon 0.1 used ldenv 0.3, which ignores `LDENV_EXTRA_FILES`: such a reference expanded empty, and the command inherited the broken value as its environment, where it outranks the files its own ldenv reads.
 
+## Releasing
+
+A change comes with a changeset (`pnpm changeset`). Only `.github/workflows/release.yml` publishes: it opens a "Version Packages" pull request from the pending changesets, and merging it builds, tests and publishes from CI with npm provenance. Each version is tagged `v<version>` (from 0.0.2, except 0.1.2 and 0.1.3: no commit carries their version).
+
 ## License
 
 MIT
