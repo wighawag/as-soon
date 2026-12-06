@@ -27,9 +27,6 @@ importers:
       '@types/node':
         specifier: ^25.0.10
         version: 25.0.10
-      as-soon:
-        specifier: ^0.0.11
-        version: 0.0.11
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -265,10 +262,6 @@ packages:
     resolution: {integrity: sha512-HGyxoOTYUyCM6stUe6EJgnd4EoewAI7zMdfqO+kGjnlZmBDz/cR5pf8r/cR4Wq60sL/p0IkcjUEEPwS3GFrIyw==}
     engines: {node: '>=8'}
 
-  as-soon@0.0.11:
-    resolution: {integrity: sha512-TnRPr8b9ho4/D6uE6YkEQzRDCaztNdjEs8RnI/KHfKvYs2W5JTv2WRIaUzW1cgNDMoAEK3W+sGhfZr45fxUOZQ==}
-    hasBin: true
-
   better-path-resolve@1.0.0:
     resolution: {integrity: sha512-pbnl5XzGBdrFU/wT4jqmJVPn2B6UHPBOhzMQkY/SPUPB6QtUXtmBHBIwCbXJol93mOpGMnQyP/+BB19q04xj7g==}
     engines: {node: '>=4'}
@@ -295,14 +288,6 @@ packages:
   dir-glob@3.0.1:
     resolution: {integrity: sha512-WkrWp9GR4KXfKGYzOLmTuGVi1UWFfws377n9cc55/tb6DuqyF6pcQ5AbiHEshaDpY9v6oaSr2XCDidGmMwdzIA==}
     engines: {node: '>=8'}
-
-  dotenv-expand@10.0.0:
-    resolution: {integrity: sha512-GopVGCpVS1UKH75VKHGuQFqS1Gusej0z4FyQkPdwjil2gNIv+LNsqBlboOzpJFZKVT95GkCyWJbBSdFEFUWI2A==}
-    engines: {node: '>=12'}
-
-  dotenv@16.6.1:
-    resolution: {integrity: sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow==}
-    engines: {node: '>=12'}
 
   enquirer@2.4.1:
     resolution: {integrity: sha512-rRqJg/6gd538VHvR3PSrdRBb/1Vy2YfzHqzvbhGIQpDRKIa4FgV/54b5Q1xYSxOOwKvjXweS26E0Q+nAMwp2pQ==}
@@ -401,10 +386,6 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  ldenv@0.3.16:
-    resolution: {integrity: sha512-ShaNPPzgUi+iGj9bsQ0TPRm6MuOcPpc1NklL0/IzJsvB0OdHwWoPhmeTVR5z0oC3zzLebrojozo/nt8d2XTZbQ==}
-    hasBin: true
-
   locate-path@5.0.0:
     resolution: {integrity: sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g==}
     engines: {node: '>=8'}
@@ -414,9 +395,6 @@ packages:
 
   lodash.startcase@4.4.0:
     resolution: {integrity: sha512-+WKqsK294HMSc2jEbNgpHpd0JfIBhp7rEV4aqXWqFr6AlXov+SlcgB1Fv01y2kGe3Gc8nMW7VA0SrGuSkRfIEg==}
-
-  lodash@4.17.23:
-    resolution: {integrity: sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==}
 
   merge2@1.4.1:
     resolution: {integrity: sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==}
@@ -856,13 +834,6 @@ snapshots:
 
   array-union@2.1.0: {}
 
-  as-soon@0.0.11:
-    dependencies:
-      '@parcel/watcher': 2.5.4
-      ldenv: 0.3.16
-      lodash: 4.17.23
-      lodash-es: 4.17.23
-
   better-path-resolve@1.0.0:
     dependencies:
       is-windows: 1.0.2
@@ -886,10 +857,6 @@ snapshots:
   dir-glob@3.0.1:
     dependencies:
       path-type: 4.0.0
-
-  dotenv-expand@10.0.0: {}
-
-  dotenv@16.6.1: {}
 
   enquirer@2.4.1:
     dependencies:
@@ -993,11 +960,6 @@ snapshots:
       '@ldenv/linux-x64': 0.10.1
       '@ldenv/windows-x64': 0.10.1
 
-  ldenv@0.3.16:
-    dependencies:
-      dotenv: 16.6.1
-      dotenv-expand: 10.0.0
-
   locate-path@5.0.0:
     dependencies:
       p-locate: 4.1.0
@@ -1005,8 +967,6 @@ snapshots:
   lodash-es@4.17.23: {}
 
   lodash.startcase@4.4.0: {}
-
-  lodash@4.17.23: {}
 
   merge2@1.4.1: {}
 

@@ -43,12 +43,11 @@
 		"@changesets/cli": "^2.31.1",
 		"@types/lodash-es": "^4.17.12",
 		"@types/node": "^25.0.10",
-		"as-soon": "^0.2.1",
 		"typescript": "^5.9.3"
 	},
 	"scripts": {
 		"build": "tsc --project tsconfig.json",
-		"dev": "as-soon -w src pnpm build",
+		"dev": "tsc --project tsconfig.json --watch",
 		"test": "pnpm build && node --test test/*.test.mjs",
 		"release:ci": "pnpm test && pnpm changeset publish"
 	}
