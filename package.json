@@ -1,6 +1,6 @@
 {
 	"name": "as-soon",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "watch and execute",
 	"author": "wighawag",
 	"license": "MIT",
@@ -43,7 +43,7 @@
 		"@changesets/cli": "^2.31.1",
 		"@types/lodash-es": "^4.17.12",
 		"@types/node": "^25.0.10",
-		"as-soon": "^0.0.11",
+		"as-soon": "^0.2.1",
 		"typescript": "^5.9.3"
 	},
 	"scripts": {
